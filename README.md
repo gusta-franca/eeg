@@ -27,7 +27,7 @@ Todos os datasets de sinais EEG disponiblizados foram pré-processados por Nieto
 
 - Foi aplicado um filtro Notch de 50 Hz e um filtro band-pass de 0,5 - 100 Hz;
 
-- Os dados foram dizimados 4 vezes, obtendo uma taxa de amostragem de 265 Hz.;
+- Os dados foram dizimados 4 vezes, obtendo uma taxa de amostragem de 256 Hz.;
 
 - Os dados foram epocados para manter apenas os dados entre o início e fim de um trial (4,5s);
 
