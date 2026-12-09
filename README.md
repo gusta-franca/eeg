@@ -1,4 +1,4 @@
-# Extração de Caracterísitcas em Sinais Biológicoss
+# Extração de Características em Sinais Biológicos
 
 Trabalho para a disciplina OPT098 - Tópicos Especiais Em Sistemas De Computação (ICO_CM) do Bacharelado em Ciêncida da Computação da Universidade Tecnolófica Federal do Paraná.
 
